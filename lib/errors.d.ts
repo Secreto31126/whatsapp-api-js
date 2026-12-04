@@ -129,7 +129,7 @@ export declare class WhatsAppAPIMissingAppSecretError extends WhatsAppAPIError {
  * ```
  *
  * @see https://whatsappapijs.web.app/types/types.TheBasicConstructorArguments.html
- * @see https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto (specifically, `importKey` and `sign` methods)
+ * @see https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto (specifically, `importKey` and `verify` methods)
  */
 export declare class WhatsAppAPIMissingCryptoSubtleError extends WhatsAppAPIError {
     /**
@@ -290,7 +290,7 @@ export declare class WhatsAppAPIFailedToVerifyTokenError extends WhatsAppAPIErro
     get docs(): string;
 }
 /**
- * Thrown when the processed payload exceeds the midddleware's size limits
+ * Thrown when the processed payload exceeds the middleware's size limits
  *
  * @description
  * This error is triggered when the payload is longer than the expected
@@ -329,6 +329,25 @@ export declare class WhatsAppAPIUnexpectedError extends WhatsAppAPIError {
      * @internal
      */
     constructor(message: string, httpStatus: number);
+    get docs(): string;
+}
+/**
+ * Thrown if the webhook field isn't handled by the library
+ *
+ * @description
+ * The main difference with {@link WhatsAppAPIUnexpectedError} is the
+ * owner of the error: it's the library fault it doesn't handle this
+ * field payload, hence the 200 HTTP status.
+ *
+ * @remarks For backwards compatibility, this error extends
+ * {@link WhatsAppAPIUnexpectedError}, even though it is an
+ * expected error if your app is subscribed to different topics.
+ */
+export declare class WhatsAppAPIUnknownFieldError extends WhatsAppAPIUnexpectedError {
+    /**
+     * @internal
+     */
+    constructor();
     get docs(): string;
 }
 //# sourceMappingURL=errors.d.ts.map

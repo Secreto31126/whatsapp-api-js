@@ -889,9 +889,16 @@ export type GetParams = {
     "hub.verify_token": string;
     "hub.challenge": string;
 };
+export type WhatsAppPhonePostValue = {
+    messaging_product: "whatsapp";
+    metadata: {
+        display_phone_number: string;
+        phone_number_id: string;
+    };
+};
 export type PostDataMessageField = {
     field: "messages";
-    value: {
+    value: WhatsAppPhonePostValue & {
         contacts?: [ServerContacts];
     } & ({
         messages: [ServerMessage];
@@ -901,7 +908,7 @@ export type PostDataMessageField = {
 };
 export type PostDataCallField = {
     field: "calls";
-    value: {
+    value: WhatsAppPhonePostValue & ({
         contacts: [ServerContacts];
         calls: [ServerCallConnect | ServerCallTerminate];
     } | {
@@ -915,21 +922,13 @@ export type PostDataCallField = {
                 type: "call";
             }
         ];
-    };
+    });
 };
 export type PostData = {
     object: "whatsapp_business_account";
     entry: {
         id: string;
-        changes: ({
-            value: {
-                messaging_product: "whatsapp";
-                metadata: {
-                    display_phone_number: string;
-                    phone_number_id: string;
-                };
-            };
-        } & (PostDataMessageField | PostDataCallField))[];
+        changes: (PostDataMessageField | PostDataCallField)[];
     }[];
 };
 /**

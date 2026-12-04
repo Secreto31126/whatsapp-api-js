@@ -222,5 +222,8 @@ export declare class WhatsAppAPI<EmittersReturnType = void> implements Cloud.Mes
      */
     private static toRecipient;
     private static isIndividualRecipient;
+    private static isPostDataMessage;
+    private static isPostDataCall;
+    private static isPostDataType;
 }
 //# sourceMappingURL=index.d.ts.map
