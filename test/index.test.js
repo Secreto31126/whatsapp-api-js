@@ -2633,7 +2633,7 @@ describe("WhatsAppAPI", () => {
                     moddedMock = new StatusWebhookMock(phoneID);
                     await rejects(Whatsapp.post(moddedMock), TypeError);
 
-                    // In conclution, it's pointless. As soon as any of the other parameters are defined,
+                    // In conclusion, it's pointless. As soon as any of the other parameters are defined,
                     // the code will return undefined for the missing ones, without any error.
 
                     // moddedMock = new StatusWebhookMock(phoneID, phone);
