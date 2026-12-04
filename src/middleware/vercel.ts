@@ -6,6 +6,11 @@ import type { GetParams } from "../types.d.ts";
 
 /**
  * Vercel serverless functions middleware for WhatsAppAPI (Node/Next.js)
+ *
+ * @deprecated Due to the new packaging policy and versioning strategy,
+ * this middleware has become unmaintainable.
+ *
+ * @see https://github.com/vercel/vercel/issues/17408
  */
 export class WhatsAppAPI extends NodeHTTPMiddleware {
     /**
