@@ -7,11 +7,11 @@ import { spy, assert } from "sinon";
 import { WhatsAppAPI } from "../lib/index.js";
 
 describe("Payload Examples", () => {
-    describe("v26", () => {
+    describe("v27", () => {
         const whatsapp = new WhatsAppAPI({
             token: "fake",
             secure: false,
-            v: "v25.0"
+            v: "v27.0"
         });
 
         const phoneID = "123456123";
