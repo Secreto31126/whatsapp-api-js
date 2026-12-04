@@ -353,7 +353,7 @@ export class WhatsAppAPIFailedToVerifyTokenError extends WhatsAppAPIError {
 }
 
 /**
- * Thrown when the processed payload exceeds the midddleware's size limits
+ * Thrown when the processed payload exceeds the middleware's size limits
  *
  * @description
  * This error is triggered when the payload is longer than the expected
