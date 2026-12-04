@@ -1,0 +1,359 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="../"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>API | whatsapp-api-js - v6.4.0</title><meta name="description" content="Documentation for whatsapp-api-js"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="../assets/style.css"/><link rel="stylesheet" href="../assets/highlight.css"/><script defer src="../assets/main.js"></script><script async src="../assets/icons.js" id="tsd-icons-script"></script><script async src="../assets/search.js" id="tsd-search-script"></script><script async src="../assets/navigation.js" id="tsd-nav-script"></script><script async src="../assets/hierarchy.js" id="tsd-hierarchy-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="../index.html" class="title">whatsapp-api-js - v6.4.0</a>
+<div id="tsd-toolbar-links"></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-menu"></use></svg></a></div></header>
+<div class="container container-main">
+<div class="col-content">
+<div class="tsd-page-title">
+<ul class="tsd-breadcrumb" aria-label="Breadcrumb">
+<li><a href="../modules/apis.html">apis</a></li>
+<li><a href="../modules/apis.Groups.html">Groups</a></li>
+<li><a href="" aria-current="page">API</a></li></ul>
+<h1>Interface API</h1></div>
+<div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">API</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-call-signature" href="#approvegroupjoinrequests-1">approveGroupJoinRequests</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerApproveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerApproveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#creategroup-1">createGroup</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">phoneID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">subject</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">description</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">joinApprovalMode</span><span class="tsd-signature-symbol">?:</span> <a href="../types/types.ClientGroupJoinApprovalMode.html" class="tsd-signature-type tsd-kind-type-alias">ClientGroupJoinApprovalMode</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#deletegroup-1">deleteGroup</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#rejectgroupjoinrequests-1">rejectGroupJoinRequests</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRejectGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRejectGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#removegroupparticipants-1">removeGroupParticipants</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">users</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ClientIndividualRecipientIdentifier.html" class="tsd-signature-type tsd-kind-type-alias">ClientIndividualRecipientIdentifier</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#resetgroupinvitelink-1">resetGroupInviteLink</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#retrievegroup-1">retrieveGroup</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">fields</span><span class="tsd-signature-symbol">?:</span> <a href="../types/types.ServerGroupField.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupField</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#retrievegroupinvitelink-1">retrieveGroupInviteLink</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#retrievegroupjoinrequests-1">retrieveGroupJoinRequests</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#retrievegroups-1">retrieveGroups</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">phoneID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">limit</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">after</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">before</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupsResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#updategroup-1">updateGroup</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">settings</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">description</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">subject</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#updategrouppicture-1">updateGroupPicture</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">form</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">check</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div>
+<section class="tsd-panel">
+<h4>Implemented by</h4>
+<ul class="tsd-hierarchy">
+<li><a href="../classes/WhatsAppAPI.WhatsAppAPI.html" class="tsd-signature-type tsd-kind-class">WhatsAppAPI</a></li></ul></section><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L18">apis/groups.ts:18</a></li></ul></aside>
+<section class="tsd-panel-group tsd-index-group">
+<section class="tsd-panel tsd-index-panel">
+<details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h5 class="tsd-index-heading uppercase">Index</h5></summary>
+<div class="tsd-accordion-details">
+<section class="tsd-index-section">
+<h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-index-list"><a href="#approvegroupjoinrequests" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>approve<wbr/>Group<wbr/>Join<wbr/>Requests</span></a>
+<a href="#creategroup" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Group</span></a>
+<a href="#deletegroup" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete<wbr/>Group</span></a>
+<a href="#rejectgroupjoinrequests" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reject<wbr/>Group<wbr/>Join<wbr/>Requests</span></a>
+<a href="#removegroupparticipants" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Group<wbr/>Participants</span></a>
+<a href="#resetgroupinvitelink" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reset<wbr/>Group<wbr/>Invite<wbr/>Link</span></a>
+<a href="#retrievegroup" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group</span></a>
+<a href="#retrievegroupinvitelink" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group<wbr/>Invite<wbr/>Link</span></a>
+<a href="#retrievegroupjoinrequests" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group<wbr/>Join<wbr/>Requests</span></a>
+<a href="#retrievegroups" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Groups</span></a>
+<a href="#updategroup" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Group</span></a>
+<a href="#updategrouppicture" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Group<wbr/>Picture</span></a>
+</div></section></div></details></section></section>
+<details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
+<section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="approvegroupjoinrequests"><span>approve<wbr/>Group<wbr/>Join<wbr/>Requests</span><a href="#approvegroupjoinrequests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="approvegroupjoinrequests-1"><span class="tsd-kind-call-signature">approveGroupJoinRequests</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerApproveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerApproveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#approvegroupjoinrequests-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Let users into a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span>: <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span>
+<div class="tsd-comment tsd-typography"><p>The join request IDs to approve</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerApproveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerApproveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L176">apis/groups.ts:176</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="creategroup"><span>create<wbr/>Group</span><a href="#creategroup" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="creategroup-1"><span class="tsd-kind-call-signature">createGroup</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">phoneID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">subject</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">description</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">joinApprovalMode</span><span class="tsd-signature-symbol">?:</span> <a href="../types/types.ClientGroupJoinApprovalMode.html" class="tsd-signature-type tsd-kind-type-alias">ClientGroupJoinApprovalMode</a><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#creategroup-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Create a new group</p>
+<p>The group isn't ready when this resolves. Its id and invite link
+arrive later on the group_lifecycle_update webhook.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">phoneID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The bot's phone ID</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">subject</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's name (128 characters max)</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">description</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's description (2048 characters max)</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">joinApprovalMode</span>: <a href="../types/types.ClientGroupJoinApprovalMode.html" class="tsd-signature-type tsd-kind-type-alias">ClientGroupJoinApprovalMode</a></span>
+<div class="tsd-comment tsd-typography"><p>If users need to be approved before joining, defaults to &quot;auto_approve&quot;</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-remarks">
+<h4 class="tsd-anchor-link" id="remarks">Remarks<a href="#remarks" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>Only available for Official Business Accounts</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L34">apis/groups.ts:34</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="deletegroup"><span>delete<wbr/>Group</span><a href="#deletegroup" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="deletegroup-1"><span class="tsd-kind-call-signature">deleteGroup</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#deletegroup-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Delete a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L115">apis/groups.ts:115</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="rejectgroupjoinrequests"><span>reject<wbr/>Group<wbr/>Join<wbr/>Requests</span><a href="#rejectgroupjoinrequests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="rejectgroupjoinrequests-1"><span class="tsd-kind-call-signature">rejectGroupJoinRequests</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRejectGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRejectGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#rejectgroupjoinrequests-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Reject users from joining a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">requests</span>: <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span>
+<div class="tsd-comment tsd-typography"><p>The join request IDs to reject</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRejectGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRejectGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L189">apis/groups.ts:189</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="removegroupparticipants"><span>remove<wbr/>Group<wbr/>Participants</span><a href="#removegroupparticipants" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="removegroupparticipants-1"><span class="tsd-kind-call-signature">removeGroupParticipants</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">users</span><span class="tsd-signature-symbol">:</span> <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ClientIndividualRecipientIdentifier.html" class="tsd-signature-type tsd-kind-type-alias">ClientIndividualRecipientIdentifier</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#removegroupparticipants-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Remove participants from a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><span class="tsd-signature-symbol">...</span><span class="tsd-kind-parameter">users</span>: <a href="../types/utils.AtLeastOne.html" class="tsd-signature-type tsd-kind-type-alias">AtLeastOne</a><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ClientIndividualRecipientIdentifier.html" class="tsd-signature-type tsd-kind-type-alias">ClientIndividualRecipientIdentifier</a><span class="tsd-signature-symbol">&gt;</span></span>
+<div class="tsd-comment tsd-typography"><p>The recipient identifiers (phone and/or bsuid) of the users to remove</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-remarks">
+<h4 class="tsd-anchor-link" id="remarks-1">Remarks<a href="#remarks-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>There's no way to add participants, users can only join via the invite link.</p>
+</div>
+<div class="tsd-tag-throws">
+<h4 class="tsd-anchor-link" id="throws">Throws<a href="#throws" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>If more than 8 users are provided</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L150">apis/groups.ts:150</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="resetgroupinvitelink"><span>reset<wbr/>Group<wbr/>Invite<wbr/>Link</span><a href="#resetgroupinvitelink" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="resetgroupinvitelink-1"><span class="tsd-kind-call-signature">resetGroupInviteLink</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#resetgroupinvitelink-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Create a new invite link for a group, the old one stops working</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L135">apis/groups.ts:135</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="retrievegroup"><span>retrieve<wbr/>Group</span><a href="#retrievegroup" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="retrievegroup-1"><span class="tsd-kind-call-signature">retrieveGroup</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">fields</span><span class="tsd-signature-symbol">?:</span> <a href="../types/types.ServerGroupField.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupField</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#retrievegroup-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Get the info of a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">fields</span>: <a href="../types/types.ServerGroupField.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupField</a><span class="tsd-signature-symbol">[]</span></span>
+<div class="tsd-comment tsd-typography"><p>The fields to get. If empty, only the group's id is returned</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L66">apis/groups.ts:66</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="retrievegroupinvitelink"><span>retrieve<wbr/>Group<wbr/>Invite<wbr/>Link</span><a href="#retrievegroupinvitelink" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="retrievegroupinvitelink-1"><span class="tsd-kind-call-signature">retrieveGroupInviteLink</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#retrievegroupinvitelink-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Get the invite link of a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupInviteLinkResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupInviteLinkResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L124">apis/groups.ts:124</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="retrievegroupjoinrequests"><span>retrieve<wbr/>Group<wbr/>Join<wbr/>Requests</span><a href="#retrievegroupjoinrequests" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="retrievegroupjoinrequests-1"><span class="tsd-kind-call-signature">retrieveGroupJoinRequests</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#retrievegroupjoinrequests-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Get the pending join requests of a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupJoinRequestsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupJoinRequestsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-remarks">
+<h4 class="tsd-anchor-link" id="remarks-2">Remarks<a href="#remarks-2" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>Only useful if the group was created with &quot;approval_required&quot;</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L164">apis/groups.ts:164</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="retrievegroups"><span>retrieve<wbr/>Groups</span><a href="#retrievegroups" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="retrievegroups-1"><span class="tsd-kind-call-signature">retrieveGroups</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">phoneID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">limit</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">after</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">before</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupsResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#retrievegroups-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Get the active groups of the bot</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">phoneID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The bot's phone ID</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">limit</span>: <span class="tsd-signature-type">number</span></span>
+<div class="tsd-comment tsd-typography"><p>How many groups to get, between 1 and 1024 (Meta defaults to 25)</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">after</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>Cursor to get the next page</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">before</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>Cursor to get the previous page</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerRetrieveGroupsResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerRetrieveGroupsResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L51">apis/groups.ts:51</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="updategroup"><span>update<wbr/>Group</span><a href="#updategroup" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="updategroup-1"><span class="tsd-kind-call-signature">updateGroup</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">settings</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">description</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">subject</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#updategroup-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Update the subject and/or description of a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">settings</span>: <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">description</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">subject</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span></span>
+<div class="tsd-comment tsd-typography"><p>The new subject (128 characters max) and/or description (2048 characters max)</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-see">
+<h4 class="tsd-anchor-link" id="see">See<a href="#see" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p><a href="#updategrouppicture" class="tsd-kind-method">updateGroupPicture</a> to change the group's picture</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L81">apis/groups.ts:81</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="updategrouppicture"><span>update<wbr/>Group<wbr/>Picture</span><a href="#updategrouppicture" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="updategrouppicture-1"><span class="tsd-kind-call-signature">updateGroupPicture</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">groupID</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">form</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">check</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span><a href="#updategrouppicture-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description"><code class="tsd-tag">Beta</code>
+<div class="tsd-comment tsd-typography"><p>Update the picture of a group</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">groupID</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>The group's ID</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">form</span>: <span class="tsd-signature-type">unknown</span></span>
+<div class="tsd-comment tsd-typography"><p>The picture's FormData, with the image in the &quot;file&quot; field</p>
+</div></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">check</span>: <span class="tsd-signature-type">boolean</span></span>
+<div class="tsd-comment tsd-typography"><p>If the FormData should be checked before uploading</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/types.ServerGroupSuccessResponse.html" class="tsd-signature-type tsd-kind-type-alias">ServerGroupSuccessResponse</a><span class="tsd-signature-symbol">&gt;</span></h4><p>The server response</p>
+
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-remarks">
+<h4 class="tsd-anchor-link" id="remarks-3">Remarks<a href="#remarks-3" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><ul>
+<li>The image must be a square JPEG of at least 192x192 pixels and up to 5MB</li>
+<li>The image scale and resolution isn't validated by the library</li>
+</ul>
+</div>
+<div class="tsd-tag-throws">
+<h4 class="tsd-anchor-link" id="throws-1">Throws<a href="#throws-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>If check is set to true and form is not a FormData</p>
+</div>
+<div class="tsd-tag-throws">
+<h4 class="tsd-anchor-link" id="throws-2">Throws<a href="#throws-2" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>If check is set to true and the form file is not a JPEG</p>
+</div>
+<div class="tsd-tag-throws">
+<h4 class="tsd-anchor-link" id="throws-3">Throws<a href="#throws-3" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>If check is set to true and the form file is too big</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/Secreto31126/whatsapp-api-js/blob/64a0b905b6e278e74d747490ce8a8904db2060a1/src/apis/groups.ts#L102">apis/groups.ts:102</a></li></ul></aside></div></li></ul></section></section></details></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details">
+<details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
+<div><a href="#approvegroupjoinrequests"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>approve<wbr/>Group<wbr/>Join<wbr/>Requests</span></a><a href="#creategroup"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Group</span></a><a href="#deletegroup"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete<wbr/>Group</span></a><a href="#rejectgroupjoinrequests"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reject<wbr/>Group<wbr/>Join<wbr/>Requests</span></a><a href="#removegroupparticipants"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Group<wbr/>Participants</span></a><a href="#resetgroupinvitelink"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reset<wbr/>Group<wbr/>Invite<wbr/>Link</span></a><a href="#retrievegroup"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group</span></a><a href="#retrievegroupinvitelink"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group<wbr/>Invite<wbr/>Link</span></a><a href="#retrievegroupjoinrequests"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Group<wbr/>Join<wbr/>Requests</span></a><a href="#retrievegroups"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>retrieve<wbr/>Groups</span></a><a href="#updategroup"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Group</span></a><a href="#updategrouppicture"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Group<wbr/>Picture</span></a></div></details></div></details></div>
+<div class="site-menu">
+<nav class="tsd-navigation"><a href="../modules.html">whatsapp-api-js - v6.4.0</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>
