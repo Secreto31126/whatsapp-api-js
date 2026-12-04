@@ -4,6 +4,8 @@ import {
     ClientMessage,
     type WhatsAppAPIConstructorArguments,
     type PostData,
+    type PostDataMessageField,
+    type PostDataCallField,
     type GetParams,
     type ClientMessageRequest,
     type ClientIndividualRecipientIdentifier,
@@ -69,7 +71,8 @@ import {
     WhatsAppAPIUnexpectedError,
     WhatsAppAPIFailedToVerifyError,
     WhatsAppAPIMissingSearchParamsError,
-    WhatsAppAPIFailedToVerifyTokenError
+    WhatsAppAPIFailedToVerifyTokenError,
+    WhatsAppAPIUnknownFieldError
 } from "./errors.js";
 
 /**
@@ -1043,11 +1046,13 @@ export class WhatsAppAPI<EmittersReturnType = void>
             throw new WhatsAppAPIUnexpectedError("Invalid payload", 400);
         }
 
-        const { field, value } = data.entry[0].changes[0];
-        const phoneID = value.metadata.phone_number_id;
+        const entry_change = data.entry[0].changes[0];
 
         // Check if the message is a message or a status update
-        if (field === "messages") {
+        if (WhatsAppAPI.isPostDataMessage(entry_change)) {
+            const { field, value } = entry_change;
+            const phoneID = value.metadata.phone_number_id;
+
             if (field in value) {
                 const message = value.messages[0];
 
@@ -1172,7 +1177,10 @@ export class WhatsAppAPI<EmittersReturnType = void>
 
                 return this.on?.status?.call(null, args);
             }
-        } else if (field === "calls") {
+        } else if (WhatsAppAPI.isPostDataCall(entry_change)) {
+            const { field, value } = entry_change;
+            const phoneID = value.metadata.phone_number_id;
+
             if (field in value) {
                 const call = value.calls[0];
 
@@ -1249,7 +1257,7 @@ export class WhatsAppAPI<EmittersReturnType = void>
 
         // If unknown payload, just ignore it
         // Facebook doesn't care about your server's opinion
-        throw new WhatsAppAPIUnexpectedError("Unexpected payload", 200);
+        throw new WhatsAppAPIUnknownFieldError();
     }
 
     get(params: GetParams) {
@@ -1499,5 +1507,24 @@ export class WhatsAppAPI<EmittersReturnType = void>
         | Partial<ClientIndividualRecipientIdentifier>
         | ClientIndividualRecipientIdentifier {
         return !("group" in r) || !r.group;
+    }
+
+    private static isPostDataMessage(
+        d: PostData["entry"][0]["changes"][0]
+    ): d is PostDataMessageField {
+        return WhatsAppAPI.isPostDataType(d, "messages");
+    }
+
+    private static isPostDataCall(
+        d: PostData["entry"][0]["changes"][0]
+    ): d is PostDataCallField {
+        return WhatsAppAPI.isPostDataType(d, "calls");
+    }
+
+    private static isPostDataType(
+        d: PostData["entry"][0]["changes"][0],
+        type: PostData["entry"][0]["changes"][0]["field"]
+    ) {
+        return typeof d === "object" && !!d && "field" in d && d.field === type;
     }
 }

@@ -1092,47 +1092,50 @@ export type GetParams = {
     "hub.challenge": string;
 };
 
+export type WhatsAppPhonePostValue = {
+    messaging_product: "whatsapp";
+    metadata: {
+        display_phone_number: string;
+        phone_number_id: string;
+    };
+};
+
 export type PostDataMessageField = {
     field: "messages";
-    value: { contacts?: [ServerContacts] } & (
-        { messages: [ServerMessage] } | { statuses: [ServerStatusPayload] }
-    );
+    value: WhatsAppPhonePostValue & {
+        contacts?: [ServerContacts];
+    } & ({ messages: [ServerMessage] } | { statuses: [ServerStatusPayload] });
 };
 
 export type PostDataCallField = {
     field: "calls";
-    value:
-        | {
-              contacts: [ServerContacts];
-              calls: [ServerCallConnect | ServerCallTerminate];
-          }
-        | {
-              statuses: [
-                  {
-                      id: `wacid.${string}`;
-                      status: "RINGING" | "ACCEPTED" | "REJECTED";
-                      timestamp: `${number}`;
-                      recipient_id: string;
-                      biz_opaque_callback_data?: string;
-                      type: "call";
-                  }
-              ];
-          };
+    value: WhatsAppPhonePostValue &
+        (
+            | {
+                  contacts: [ServerContacts];
+                  calls: [ServerCallConnect | ServerCallTerminate];
+              }
+            | {
+                  statuses: [
+                      {
+                          id: `wacid.${string}`;
+                          status: "RINGING" | "ACCEPTED" | "REJECTED";
+                          timestamp: `${number}`;
+                          recipient_id: string;
+                          biz_opaque_callback_data?: string;
+                          type: "call";
+                      }
+                  ];
+              }
+        );
 };
 
 export type PostData = {
     object: "whatsapp_business_account";
     entry: {
         id: string;
-        changes: ({
-            value: {
-                messaging_product: "whatsapp";
-                metadata: {
-                    display_phone_number: string;
-                    phone_number_id: string;
-                };
-            };
-        } & (PostDataMessageField | PostDataCallField))[];
+        // Or unknown, but I really like it when IntelliSense works :)
+        changes: (PostDataMessageField | PostDataCallField)[];
     }[];
 };
 

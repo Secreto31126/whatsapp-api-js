@@ -2633,7 +2633,7 @@ describe("WhatsAppAPI", () => {
                     moddedMock = new StatusWebhookMock(phoneID);
                     await rejects(Whatsapp.post(moddedMock), TypeError);
 
-                    // In conclution, it's pointless. As soon as any of the other parameters are defined,
+                    // In conclusion, it's pointless. As soon as any of the other parameters are defined,
                     // the code will return undefined for the missing ones, without any error.
 
                     // moddedMock = new StatusWebhookMock(phoneID, phone);
@@ -2655,6 +2655,44 @@ describe("WhatsAppAPI", () => {
                     // assert.throws(function() {
                     //     Whatsapp.post(moddedMock);
                     // }, TypeError);
+                });
+            });
+
+            describe("Unknown", () => {
+                beforeEach(() => {
+                    // This should improve the test speed
+                    // Validation is already tested in the previous section
+                    Whatsapp.secure = false;
+                });
+
+                it("should ignore unknown fields with WhatsAppAPIUnexpectedError(200)", async () => {
+                    await rejects(
+                        Whatsapp.post({
+                            object: "whatsapp_business_account",
+                            entry: [
+                                {
+                                    id: "123",
+                                    changes: [
+                                        {
+                                            field: "message_template_status_update",
+                                            value: {
+                                                event: "APPROVED",
+                                                message_template_id: 12345678,
+                                                message_template_name:
+                                                    "my_message_template",
+                                                message_template_language:
+                                                    "es-AR",
+                                                reason: null,
+                                                message_template_category:
+                                                    "MARKETING"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }),
+                        LibErrors.WhatsAppAPIUnknownFieldError
+                    );
                 });
             });
         });
