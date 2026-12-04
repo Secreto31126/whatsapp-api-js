@@ -2,6 +2,11 @@ import { WhatsAppAPI as NodeHTTPMiddleware } from "./node-http.js";
 import type { VercelRequest } from "@vercel/node";
 /**
  * Vercel serverless functions middleware for WhatsAppAPI (Node/Next.js)
+ *
+ * @deprecated Due to the new packaging policy and versioning strategy,
+ * this middleware has become unmaintainable.
+ *
+ * @see https://github.com/vercel/vercel/issues/17408
  */
 export declare class WhatsAppAPI extends NodeHTTPMiddleware {
     /**
