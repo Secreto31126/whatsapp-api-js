@@ -172,7 +172,7 @@
         "eslint": "10.16.0",
         "eslint-config-prettier": "10.1.9",
         "eslint-plugin-tsdoc": "0.5.4",
-        "glob": "13.0.6",
+        "glob": "14.0.6",
         "globals": "17.15.0",
         "prettier": "3.10.1",
         "sinon": "22.1.0",
