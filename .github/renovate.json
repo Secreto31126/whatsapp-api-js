@@ -19,6 +19,7 @@
     "prHeader": "",
     "prFooter": "",
     "semanticCommits": "enabled",
+    "ignoreDeps": ["@vercel/node"],
     "packageRules": [
         {
             "matchPackageNames": ["esbuild"],
