@@ -1,6 +1,8 @@
 {
     "baseBranchPatterns": ["main"],
-    "dependencyDashboard": true,
+    "dependencyDashboard": {
+        "enabled": true
+    },
     "extends": [
         "config:recommended",
         "group:allNonMajor",
