@@ -162,7 +162,7 @@ export class WhatsAppAPIMissingAppSecretError extends WhatsAppAPIError {
  * ```
  *
  * @see https://whatsappapijs.web.app/types/types.TheBasicConstructorArguments.html
- * @see https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto (specifically, `importKey` and `sign` methods)
+ * @see https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto (specifically, `importKey` and `verify` methods)
  */
 export class WhatsAppAPIMissingCryptoSubtleError extends WhatsAppAPIError {
     /**
