@@ -21,7 +21,7 @@
         },
         "packageManager": {
             "name": "pnpm",
-            "version": "12.25.1",
+            "version": "12.26.0",
             "onFail": "warn"
         }
     },
@@ -173,7 +173,7 @@
         "eslint-plugin-tsdoc": "0.5.4",
         "glob": "15.0.0",
         "globals": "17.15.0",
-        "prettier": "3.10.1",
+        "prettier": "3.10.2",
         "sinon": "22.1.0",
         "typedoc": "0.28.20",
         "typescript": "5.9.3",
