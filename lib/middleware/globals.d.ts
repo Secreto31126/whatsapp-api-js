@@ -19,6 +19,16 @@ export declare abstract class WhatsAppAPIMiddleware extends WhatsAppAPI<void> {
      */
     static _MAX_PAYLOAD_SIZE: number;
     /**
+     * The max number of chunks/frames received from the client.
+     * If the message is sent in more frames than necessary,
+     * the API will throw 413 to prevent a DoS attack.
+     *
+     * Thanks @rix4uni for the report!
+     *
+     * @see https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview#payload-size
+     */
+    static _MAX_CHUNKS: number;
+    /**
      * This method should be called when the server receives a POST request.
      * Each child implements it differently depending on the framework.
      *
