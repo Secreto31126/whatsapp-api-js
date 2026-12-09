@@ -58,12 +58,15 @@ export class WhatsAppAPI extends WhatsAppAPIMiddleware {
                 const buf = typeof c === "string" ? Buffer.from(c) : c;
 
                 received += buf.length;
-                if (received > WhatsAppAPI._MAX_PAYLOAD_SIZE) {
+                if (
+                    received > WhatsAppAPI._MAX_PAYLOAD_SIZE ||
+                    chunks.length >= WhatsAppAPI._MAX_CHUNKS
+                ) {
                     readable.destroy();
                     throw new WhatsAppAPIPayloadTooLargeError();
                 }
 
-                chunks.push(c);
+                chunks.push(buf);
             }
 
             return Buffer.concat(chunks).toString("utf-8");
