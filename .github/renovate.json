@@ -5,7 +5,10 @@
     },
     "extends": [
         "config:recommended",
+        "group:nodeJsWithTypes",
+        "group:pnpm",
         "group:allNonMajor",
+        "group:githubArtifactActions",
         "helpers:disableTypesNodeMajor",
         "schedule:earlyMondays"
     ],
