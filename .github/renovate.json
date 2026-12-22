@@ -27,6 +27,40 @@
         {
             "matchPackageNames": ["esbuild"],
             "versioning": "regex:^(?<compatibility>\\d+)\\.(?<major>\\d+)\\.(?<patch>\\d+)?$"
+        },
+        {
+            "groupName": "all non-major dependencies",
+            "groupSlug": "all-minor-patch",
+            "matchDatasources": [
+                "docker",
+                "node-version",
+                "npm"
+            ],
+            "matchPackageNames": [
+                "!node"
+            ]
+        },
+        {
+            "groupName": "all non-major dependencies",
+            "groupSlug": "all-minor-patch",
+            "matchDatasources": [
+                "docker",
+                "npm"
+            ],
+            "matchPackageNames": [
+                "!pnpm",
+                "!ghcr.io/pnpm/pnpm"
+            ]
+        },
+        {
+            "groupName": "all non-major dependencies",
+            "groupSlug": "all-minor-patch",
+            "matchDatasources": [
+                "npm"
+            ],
+            "matchPackageNames": [
+                "!@types/node"
+            ]
         }
     ]
 }
