@@ -7,7 +7,6 @@
         "config:recommended",
         "group:nodeJsWithTypes",
         "group:pnpm",
-        "group:allNonMajor",
         "group:githubArtifactActions",
         "helpers:disableTypesNodeMajor",
         "schedule:earlyMondays"
@@ -31,35 +30,15 @@
         {
             "groupName": "all non-major dependencies",
             "groupSlug": "all-minor-patch",
-            "matchDatasources": [
-                "docker",
-                "node-version",
-                "npm"
-            ],
             "matchPackageNames": [
-                "!node"
-            ]
-        },
-        {
-            "groupName": "all non-major dependencies",
-            "groupSlug": "all-minor-patch",
-            "matchDatasources": [
-                "docker",
-                "npm"
-            ],
-            "matchPackageNames": [
+                "*",
+                "!node",
+                "!@types/node",
                 "!pnpm",
-                "!ghcr.io/pnpm/pnpm"
-            ]
-        },
-        {
-            "groupName": "all non-major dependencies",
-            "groupSlug": "all-minor-patch",
-            "matchDatasources": [
-                "npm"
             ],
-            "matchPackageNames": [
-                "!@types/node"
+            "matchUpdateTypes": [
+                "minor",
+                "patch"
             ]
         }
     ]
