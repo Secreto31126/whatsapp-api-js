@@ -5,7 +5,7 @@
     },
     "extends": [
         "config:recommended",
-        "group:nodeJsWithTypes",
+        "group:nodeJs",
         "group:pnpm",
         "group:githubArtifactActions",
         "helpers:disableTypesNodeMajor",
@@ -32,8 +32,7 @@
             "groupSlug": "all-minor-patch",
             "matchPackageNames": [
                 "!node",
-                "!@types/node",
-                "!pnpm",
+                "!pnpm"
             ],
             "matchUpdateTypes": [
                 "minor",
