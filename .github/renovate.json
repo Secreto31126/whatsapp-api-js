@@ -30,14 +30,8 @@
         {
             "groupName": "all non-major dependencies",
             "groupSlug": "all-minor-patch",
-            "matchPackageNames": [
-                "!node",
-                "!pnpm"
-            ],
-            "matchUpdateTypes": [
-                "minor",
-                "patch"
-            ]
+            "matchPackageNames": ["!node", "!pnpm"],
+            "matchUpdateTypes": ["minor", "patch"]
         }
     ]
 }
