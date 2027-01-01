@@ -171,13 +171,13 @@
         "eslint": "10.17.0",
         "eslint-config-prettier": "10.2.0",
         "eslint-plugin-tsdoc": "0.5.4",
-        "glob": "15.0.17",
+        "glob": "15.0.20",
         "globals": "17.15.1",
         "prettier": "3.10.3",
         "sinon": "22.1.0",
         "typedoc": "0.28.20",
         "typescript": "5.9.3",
-        "typescript-eslint": "8.77.0",
+        "typescript-eslint": "8.79.0",
         "undici": "8.14.1"
     }
 }
